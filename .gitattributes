@@ -1,0 +1,5 @@
+# Pronunciation recordings are licensed only for use within Kanori.
+# Exclude them from Git-generated source archives (including GitHub source ZIPs).
+/public/audio/** export-ignore
+/dist/** export-ignore
+/dist-ssr/** export-ignore

@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "Kanori — Your journey into Japanese",
+  "short_name": "Kanori",
+  "description": "Learn Japanese hiragana and katakana, one sound at a time.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6f8f6",
+  "theme_color": "#f6f8f6",
+  "icons": [
+    {
+      "src": "./assets/KanoriLogo.png",
+      "sizes": "1254x1254",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

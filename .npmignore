@@ -1,0 +1,4 @@
+# Pronunciation recordings are not licensed for separate redistribution.
+public/audio/
+dist/
+dist-ssr/
